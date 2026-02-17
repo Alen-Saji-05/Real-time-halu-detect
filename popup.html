@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Hallucination Detector</title>
+    <link rel="stylesheet" href="popup.css" />
+</head>
+
+<body>
+    <header class="header">
+        <div class="header__brand">
+            <div class="header__icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                    <path d="M12 2L2 7l10 5 10-5-10-5z" fill="url(#pg1)" />
+                    <path d="M2 17l10 5 10-5" stroke="url(#pg2)" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                    <path d="M2 12l10 5 10-5" stroke="url(#pg2)" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                    <defs>
+                        <linearGradient id="pg1" x1="2" y1="2" x2="22" y2="12">
+                            <stop stop-color="#818cf8" />
+                            <stop offset="1" stop-color="#c084fc" />
+                        </linearGradient>
+                        <linearGradient id="pg2" x1="2" y1="12" x2="22" y2="22">
+                            <stop stop-color="#818cf8" />
+                            <stop offset="1" stop-color="#c084fc" />
+                        </linearGradient>
+                    </defs>
+                </svg>
+            </div>
+            <h1 class="header__title">Hallucination Detector</h1>
+        </div>
+    </header>
+
+    <main class="main">
+        <!-- Status Card -->
+        <div class="status-card" id="statusCard">
+            <div class="status-indicator" id="statusIndicator">
+                <div class="status-dot" id="statusDot"></div>
+                <span class="status-text" id="statusText">Checking…</span>
+            </div>
+            <p class="status-site" id="statusSite"></p>
+        </div>
+
+        <!-- Stats -->
+        <div class="stats" id="stats">
+            <div class="stat">
+                <span class="stat__value" id="issueCount">—</span>
+                <span class="stat__label">Issues Found</span>
+            </div>
+            <div class="stat">
+                <span class="stat__value" id="lastScan">—</span>
+                <span class="stat__label">Last Scan</span>
+            </div>
+        </div>
+
+        <!-- Toggle -->
+        <div class="toggle-row">
+            <span class="toggle-label">Auto-scan responses</span>
+            <label class="toggle">
+                <input type="checkbox" id="toggleCheck" checked />
+                <span class="toggle__slider"></span>
+            </label>
+        </div>
+
+        <!-- Supported Sites -->
+        <div class="sites">
+            <p class="sites__title">Supported Sites</p>
+            <div class="sites__list">
+                <span class="site-tag" data-site="chatgpt">ChatGPT</span>
+                <span class="site-tag" data-site="claude">Claude</span>
+                <span class="site-tag" data-site="gemini">Gemini</span>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <span>v2.0</span>
+        <span class="footer__dot">·</span>
+        <span>JSON saved to Downloads/AHD_Data/</span>
+    </footer>
+
+    <script src="popup.js"></script>
+</body>
+
+</html>
