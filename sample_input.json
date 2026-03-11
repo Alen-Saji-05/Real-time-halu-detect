@@ -1,0 +1,4 @@
+{
+  "question": "What is machine learning and how does it work?",
+  "answer": "Machine learning is a subset of artificial intelligence that enables computers to learn from data without being explicitly programmed. It works by using algorithms to find patterns in training data, then applies these patterns to make predictions on new data. Common techniques include neural networks, decision trees, and support vector machines."
+}
